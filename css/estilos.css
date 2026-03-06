@@ -1,0 +1,22 @@
+body {
+  min-height: 100vh;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#imgPoster {
+  display: block;
+  margin: 0 auto;
+}
+
+#pResena {
+  text-align: justify;
+  line-height: 1.7;
+}
+
+#pError {
+  min-height: 24px;
+}
