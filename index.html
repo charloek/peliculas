@@ -4,7 +4,67 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Consulta de Peliculas</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+
+  <header>
+    <nav class="navbar navbar-dark bg-dark px-3">
+      <span class="navbar-brand mb-0 h1">Tecnologías Aplicadas a Internet</span>
+    </nav>
+  </header>
+
+  <main class="container mt-4">
+    <section>
+      <h2 class="text-center mb-4">Consulta de Peliculas</h2>
+
+      <div class="row justify-content-center mb-3">
+        <div class="col-md-6 d-flex gap-2">
+          <input type="text" id="inputNombre" class="form-control" placeholder="Nombre de la película">
+          <button id="btnBuscar" class="btn btn-primary">Buscar</button>
+        </div>
+      </div>
+
+      <p id="pError" class="text-center text-danger"></p>
+
+      <div id="seccionResultado" class="d-none">
+        <h4 class="text-center mb-3">Resultado</h4>
+        <div class="row">
+          <div class="col-md-4">
+            <table class="table table-bordered table-dark">
+              <tbody>
+                <tr>
+                  <th>Nombre</th>
+                  <td id="tdNombre"></td>
+                </tr>
+                <tr>
+                  <th>Año de Realizacion</th>
+                  <td id="tdAnio"></td>
+                </tr>
+                <tr>
+                  <th colspan="2" class="text-center">
+                    <img id="imgPoster" src="" alt="Poster" class="img-fluid rounded" style="max-height: 250px;">
+                  </th>
+                </tr>
+                <tr>
+                  <th>Actores principales</th>
+                  <td id="tdActores"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="col-md-8">
+            <h5>Reseña</h5>
+            <p id="pResena" class="text-justify"></p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/peliculas.js"></script>
 </body>
 </html>
